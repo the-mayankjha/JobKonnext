@@ -45,13 +45,13 @@ JobKonnect is a modern web application designed to bridge the gap between job se
 graph TD
     User((User))
 
-    subgraph Client [Frontend (Vite + React)]
+    subgraph Client ["Frontend (Vite + React)"]
         UI[User Interface]
         AuthLib[Firebase Auth SDK]
         Store[State Store]
     end
 
-    subgraph Server [Backend (Express + Node.js)]
+    subgraph Server ["Backend (Express + Node.js)"]
         API[REST API Gateway]
         AuthService[Auth Controller]
         ATSService[ATS Controller]
@@ -60,11 +60,11 @@ graph TD
         Middleware[Auth Middleware]
     end
 
-    subgraph Data [Persistence]
+    subgraph Data ["Persistence"]
         DB[(MongoDB)]
     end
 
-    subgraph External [Services]
+    subgraph External ["Services"]
         FirebaseAuth[Firebase Identity Platform]
     end
 
